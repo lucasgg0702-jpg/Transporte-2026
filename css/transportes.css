@@ -1,0 +1,237 @@
+/*seccion inicio*/
+body{
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    line-height: 20px;
+}
+header{
+    background-color: #2e64a2;
+    padding: 16px 0;
+}
+header h1{
+    color: white;
+    font-size: 40px;
+    font-weight: 100;
+    font-style: italic;
+    display: inline-block;
+    position: relative;
+    bottom: 35px;
+    margin-left: 10px;
+}
+nav{
+    background-color: #6da9ed;
+    margin-bottom: 20px;
+}
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+nav ul li{
+    flex-grow: 1;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    padding: 3px 6px;
+    display: block;
+    text-align: center;
+}
+footer{
+    background-color: #ccc;
+    clear: both;
+    color: #333;
+    text-align: center;
+    padding: 5px 0;
+    margin-top: 20px;
+}
+nav ul li a.activo{
+    background-color: #4c76a5;
+}
+.holder{
+    max-width: 960px;
+    margin: 0 auto;
+}
+header img{
+    width: 150px;
+    height: auto; /*mantiene la proporción*/
+}
+/* Que ocupe todo el ancho del contenedor y tenga altura fija */
+main > div img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover; /*recorta la imagen manteniendo la proporción*/
+    display: block;
+}
+h2{
+    color: #2e64a1;
+    font-weight: 400;
+}
+.bienvenidos{
+    width: 75%;
+    padding-right: 10px;
+    box-sizing: border-box;
+}
+.testimonios{
+    width: 25%;
+}
+.columnas{
+    display: flex;
+    justify-content: space-between;
+}
+.bienvenidos p{
+    font-size: 18px;
+    text-align: justify;
+}
+.testimonio{
+    background-color: #ccc;
+    padding: 16px;
+}
+.testimonio .cita{
+    font-weight: bold;
+    font-style: italic;
+    font-size: 22px;
+    display: block;
+}
+.testimonio .autor{
+    font-size: 10px;
+    text-align: center;
+    display: block;
+    margin: 12px 0;
+}
+/*seccion historia*/
+.historia p{
+    font-size: 13px;
+    text-align: justify;
+}
+.personas{
+    display: flex;
+    justify-content: space-between;
+}
+.persona{
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 18%;
+    text-align: center;
+    padding: 18px;
+    box-sizing: border-box;
+}
+.persona img{
+    border-radius: 50%; /*muestra la imágen de manera circular*/
+    max-width: 150px;
+    height: 150px; /*hace que la imágen sea cuadrada*/
+    object-fit: cover; /* recorta sin deformar */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+.persona h5,
+.persona h6 {
+    margin: 0;
+    font-weight: normal;
+    color: #2e64a1;
+}
+.persona h5{
+    font-size: 14px;
+    margin-top: 5px;
+}
+.persona h6{
+    font-size: 11px;
+    font-style: italic;
+}
+.persona p{
+    color: #666;
+    font-size: 12px;
+}
+/*seccion servicios*/
+.servicio{
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 16px;
+    margin: 16px 0;
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+.servicio .info h4{
+    color: #2e64a1;
+    font-weight: 500;
+    font-style: italic;
+    border-bottom: 1px solid #2e64a1;
+    padding-bottom: 10px;
+}
+.servicio .info p{
+    font-size: 13px;
+    line-height: 19px;
+}
+.servicio img{
+    height: 225px;
+    border-radius: 13px;
+    display: block;
+    max-width: 225px;
+}
+.servicio:nth-child(even) {
+    flex-direction: row-reverse;
+}
+/*sección galeria*/
+.galeria{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly; /*espacio uniforme entre imágenes*/
+    /*justify-content: center; centrado sin espacio entre imagenes*/
+}
+.galeria img {
+    width: 175px;
+    height: 175px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    padding: 0.3em;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+}
+/*sección novedades*/
+/*sección contacto*/
+.contacto{
+    display: flex;
+    gap: 24px;
+}
+.contacto div{
+    width: 100%;
+}
+.datos p{
+    font-size: 14px;
+}
+.datos ul li{
+    font-size: 13px;
+}
+.formulario p{
+    display: flex;
+}
+.formulario p label{
+    min-width: 80px;
+    display: flex;
+    align-items: center;
+}
+.formulario p:nth-child(4){
+    align-items: start;
+}
+.formulario textarea{
+    resize: none;
+    height: 150px;
+}
+.formulario input[type="submit"],
+.formulario input[type="reset"]{
+    background: #6da9ed;
+    color: white;
+    font-size: 16px;
+    padding: 6px 20px;
+    width: auto;
+    cursor: pointer;
+}
+.formulario input[type="submit"]:hover,
+.formulario input[type="reset"]{
+    background-color:#2e64a1;
+}
+.formulario p:last-child { /*alinea los dos imputs */
+    align-items: center;
+    gap: 6px;
+}
